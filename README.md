@@ -17,4 +17,9 @@ node main.js
 - `length`, `keys`, `values` and `entries` look at one bucket, not at the whole map.
 - The buckets never grow.
 
+## What I practiced
+
+- Turning a string into a number with a hash function
+- Buckets, collisions and chaining
+
 Part of [The Odin Project](https://www.theodinproject.com/).
